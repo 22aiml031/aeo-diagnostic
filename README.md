@@ -20,8 +20,8 @@
 <br/>
 <br/>
 
-> 🏆 **Built for Pixii.ai Founding Engineer Challenge**
->
+
+
 > A full-stack AI productivity platform that tells Amazon sellers and brands
 > exactly **how visible they are across every major AI engine.**
 
@@ -387,7 +387,7 @@ Built with ❤️ by **Devang Patel**
 
 Computer Science Student | AI Enthusiast | Builder
 
-🏆 Built for **Pixii.ai Founding Engineer Challenge**
+
 
 [![GitHub](https://img.shields.io/badge/GitHub-22aim1031-181717?style=for-the-badge&logo=github)](https://github.com/22aim1031)
 
